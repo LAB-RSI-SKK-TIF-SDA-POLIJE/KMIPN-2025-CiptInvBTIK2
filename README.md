@@ -50,6 +50,3 @@ SAFORA adalah ekosistem IoT + mobile app yang menggabungkan perangkat berbasis *
 - `IoT/` — Firmware ESP32 (PlatformIO/Arduino) untuk sensor, kontrol aktuator, BLE, dan logika keselamatan.
 - `Mobile/` — Source code aplikasi Flutter (`safora_app`) untuk monitoring, konfigurasi, dan fitur pendukung.
 - `Sertificate/` — Dokumen sertifikat pencapaian lomba.
-
-## Dosen Pembimbing: 
-Rani Purbaningtyas, S.Kom., M.T
