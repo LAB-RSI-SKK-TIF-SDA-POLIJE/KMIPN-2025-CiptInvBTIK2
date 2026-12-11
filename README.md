@@ -51,8 +51,5 @@ SAFORA adalah ekosistem IoT + mobile app yang menggabungkan perangkat berbasis *
 - `Mobile/` — Source code aplikasi Flutter (`safora_app`) untuk monitoring, konfigurasi, dan fitur pendukung.
 - `Sertificate/` — Dokumen sertifikat pencapaian lomba.
 
-## Lisensi
-Project ini menggunakan lisensi MIT. Lihat file [LICENSE](LICENSE) untuk detail.
-
 ## Dosen Pembimbing: 
 Rani Purbaningtyas, S.Kom., M.T
